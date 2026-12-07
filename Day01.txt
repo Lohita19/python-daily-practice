@@ -1,0 +1,11 @@
+Introduction to Python (CS50P)
+    1) functions and variables
+    2) Conditions
+    3) Loops
+    4) Exceptions
+    5) Libraries
+    6) Unit tests
+    7) File I/O
+    8) Regular Expressions
+    9) Object Oriented Programming
+    10) Tools and Tool Kit
