@@ -1,2 +1,2 @@
 price = "19.99"
-print(int(price))
+print(int(float(price)))
