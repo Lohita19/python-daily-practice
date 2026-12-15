@@ -9,3 +9,7 @@ for x in [1,2]:
 word = "Lohi"
 print(word[0])
 print(word[-4])
+
+
+word = "AI_ENGINEER"
+print(word[8:1:-2])
