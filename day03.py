@@ -10,7 +10,7 @@ if guess == secret:
 else:
     print("Wrong Password!!")
 name = "Lohi"
-if "h" in name:
+if "H" in name:
     print("Yes")
 else:
     print("No")
