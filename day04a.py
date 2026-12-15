@@ -1,2 +1,6 @@
-for i in range(12,-1,-2) :
+for i in range(10,-1,-2) :
     print(i)
+
+for x in [1,2]:
+    for y in ["A","B"] :
+        print(x,y)
